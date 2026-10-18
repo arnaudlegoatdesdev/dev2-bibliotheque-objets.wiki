@@ -573,7 +573,6 @@ L'interface utilisateur doit offrir une navigation intuitive, fluide et accessib
 - **ENF-11.1** : L'interface doit proposer un design ergonomique respectant les principes d'accessibilité de base (notamment des contrastes de couleurs suffisants et une taille de police lisible) pour faciliter la lecture sur les écrans de la bibliothèque.
 - **ENF-11.2** : Le système doit fournir un retour visuel immédiat et explicite à l'utilisateur suite à chaque action validée (confirmation de succès, message d'alerte en cas d'erreur de saisie ou blocage).
 
-> **Pourquoi ?** Une bonne expérience utilisateur (UX) et une interface (UI) épurée permettent aux bénévoles d'enchaîner rapidement les opérations aux heures de forte affluence tout en réduisant les risques d'erreurs de saisie.
 ## 4. Contraintes
 - Les données sont traitées conformément au RGPD.
 - Le développement de l'application est effectué en python en accord avec le cours de développement informatique 2.
@@ -587,8 +586,9 @@ Le projet est réalisé dans un cadre scolaire , sans coût pour la bibliothèqu
 ### 6.1. Livrables
 - **L-01** L'Application installée et mise en ligne
 - **L-02** Une guide d'utilisation pour la responsable et les bénévoles
-- **L-03** La repsie de la listes des membres et des objets depuis le fichier excel
+- **L-03** La reprise de la listes des membres et des objets depuis le fichier excel
 - **L-04** Le code source et la documentation technique
+- **L-05** Le guide d'installation et de configuration de l'application
 
 ### 6.2. Échéances
 | SEMAINE | ECHEANCE                                                              |
