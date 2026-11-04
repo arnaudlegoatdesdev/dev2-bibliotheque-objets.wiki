@@ -214,23 +214,38 @@ Pour le système de gestion d'une bibliothèque d'objets, les exigences fonction
 
 #### Vue d'ensemble du MVP
 
-Le MVP (*Minimum Viable Product*) sera centré sur les fonctionnalités indispensables au fonctionnement de la bibliothèque. Il permettra au Bénévole et/ou à l’Administrateur de gérer :
+Le MVP sera centré sur le suivi de la disponibilité et de l’état des objets pendant une permanence. Il permettra de démontrer un cycle simple : consulter un objet, enregistrer son emprunt puis enregistrer son retour.
 
-* Les membres
-* Les comptes utilisateurs
-* Le catalogue des objets et leurs types
-* Les formules d'abonnement et les abonnements des membres
-* Les réservations, les emprunts et les retours d’objets
+Il comprendra une version limitée de deux fonctionnalités :
 
-Il permettra également d'enregistrer les réservations, les emprunts et les retours d'objets afin d'assurer le suivi de leur disponibilité et de leur état physique.
+- F-03 : consulter le catalogue, rechercher un objet par son nom et afficher son état et sa disponibilité.
+- F-08 : enregistrer l’emprunt d’un objet par un membre existant, calculer la date de retour prévue à une semaine et enregistrer son retour avec son état.
 
-Les fonctionnalités de notification automatique et d'envoi de reçus par e-mail pourront être intégrées dans une version ultérieure, selon le périmètre retenu et la validation de Madame Pereira.
+Un objet déjà emprunté, endommagé ou incomplet ne pourra pas être prêté. Après un retour, sa disponibilité sera actualisée selon son état. Les informations enregistrées seront conservées après fermeture de l’application.
 
-Les fonctionnalités **F-01** à **F-10** sont détaillées ci-dessous sous forme d'exigences fonctionnelles. Les fonctionnalités **F-11** à **F-14** seront précisées ultérieurement, notamment en ce qui concerne les délais d'envoi, les événements déclencheurs et les canaux de notification.
+La démonstration utilisera un petit catalogue d’objets sans caution et des membres fictifs préchargés. La gestion des membres et des abonnements, les réservations, les prolongations, les cautions, les comptes utilisateurs, l’importation, les sauvegardes administrables et les notifications seront réalisés dans des incréments ultérieurs.
 
-Le MVP intégrera également les fonctionnalités de sauvegarde et de restauration des données ainsi que l’importation initiale des données existantes de la bibliothèque. Cette importation permettra de récupérer les données des membres et du catalogue actuellement stockées dans Airtable, ainsi que l’historique des emprunts conservé dans un tableur, après vérification de leur cohérence.
+Ce périmètre répond à deux difficultés centrales de La Remise : connaître la disponibilité des objets et éviter de remettre en circulation un objet endommagé ou incomplet. Il constitue une proposition à faire valider par la cliente et l’enseignante.
 
-#### Détail des exigences fonctionnelles (MVP)
+#### Exigences retenues pour le MVP
+
+Les fiches complètes qui suivent décrivent le produit final. Seules les parties suivantes seront développées pour le MVP :
+
+| Fonctionnalité | Exigence du produit final | Partie retenue pour le MVP                                                                                                                                                                         |
+|----------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| F-03           | EF-03.6                   | Distinguer l’état physique de la disponibilité de chaque exemplaire préchargé.                                                                                                                     |
+| F-03           | EF-03.9, partiellement    | Consulter le catalogue et les informations des objets, sans impression.                                                                                                                            |
+| F-03           | EF-03.10, partiellement   | Rechercher un objet par son nom ; tri et autres filtres reportés.                                                                                                                                  |
+| F-08           | EF-08.1 et EF-08.2        | Sélectionner un membre fictif existant et enregistrer l’objet, le membre, la date de sortie et l’échéance à une semaine.                                                                           |
+| F-08           | EF-08.4, partiellement    | Refuser un emprunt si l’objet est déjà emprunté, endommagé ou incomplet.                                                                                                                           |
+| F-08           | EF-08.6 et EF-08.7        | Enregistrer la date de retour réelle et l’état de l’objet : bon, usure normale, endommagé ou incomplet.                                                                                            |
+| F-08           | EF-08.8, partiellement    | Après le retour, rendre l’objet disponible s’il est en bon état ou présente une usure normale ; le laisser indisponible s’il est endommagé ou incomplet. La gestion des réservations est reportée. |
+| F-08           | EF-08.12                  | Conserver les emprunts enregistrés ; les données restent présentes après fermeture et réouverture de l’application.                                                                                |
+
+La démonstration utilise un seul poste local, des membres fictifs autorisés à emprunter et des exemplaires fictifs de catégorie A, sans caution, sans kit et sans réservation. Les identifiants des exemplaires sont distincts dès le chargement du jeu de démonstration.
+
+Aucune création ou modification des fiches de membres ou d’objets, authentification, gestion des abonnements, contrôle de quota ou de retard, prolongation, réservation, caution, impression, importation Airtable/Excel ou sauvegarde administrable n’est incluse dans le MVP. Ces fonctions et contrôles restent prévus pour la suite ; les règles métier du produit final ne sont pas modifiées.
+
 
 #### F-01 : Gérer les membres
 
