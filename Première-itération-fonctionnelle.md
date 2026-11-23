@@ -12,7 +12,7 @@ l’ajout et la modification des objets ainsi que la vérification d’abonnemen
 ## Scénario pour la démonstration
 
 Le bénévole consulte le catalogue, prête la perceuse à David, tente de
-la prêter une deuxième fois, puis enregistre son retour en bon état.
+la prêter une deuxième fois, puis enregistre son retour en état endommagé et ensuite on vérifie que cette perceuse ne peux être re-prêtée.
 
 ## Limites de la version actuelle
 
