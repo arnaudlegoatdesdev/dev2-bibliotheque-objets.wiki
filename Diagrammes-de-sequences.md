@@ -22,4 +22,8 @@ Lorsque toutes les conditions sont réunies, le système enregistre l'emprunt et
 
 <img width="702" height="482" alt="Sequence" src="https://github.com/user-attachments/assets/78111e0d-92b1-4464-9669-c041085373a0" />
 
+- Le catalogue fournit la liste des objets.
+
+- L’interface terminal l’affiche avec l’état et la disponibilité de chaque objet.
+
 *Réalisé par Flion Arnaud*
