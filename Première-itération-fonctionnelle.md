@@ -17,5 +17,3 @@ la prêter une deuxième fois, puis enregistre son retour en état endommagé et
 ## Limites de la version actuelle
 
 Les données sont réinitialisées au redémarrage. La recherche par nom
-et l’échéance à sept jours restent à intégrer. Un objet rendu endommagé
-est bloqué au prêt, mais s’affiche encore à tort comme disponible.
