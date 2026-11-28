@@ -4,6 +4,10 @@ L’IA a été partiellement utilisée comme aide à la rédaction, notamment po
 
 Modèles utilisés : GPT 6, GPT 6.1 et Gemini.
 
+## Conversation avec le client
+
+https://oui.ephec.be/channels/cb35a9b0-86bd-4562-aed3-fab8e54a8994
+
 # Cahier des charges - Bibliothèque d'objets
 
 ## Informations sur le document
