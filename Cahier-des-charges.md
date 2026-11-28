@@ -18,10 +18,14 @@ https://oui.ephec.be/channels/cb35a9b0-86bd-4562-aed3-fab8e54a8994
     Groupe 2TL1-6
 ### Validation du projet par le client
 
+La validation du cahier des charges par la cliente reste à confirmer.
+
 ### Historique des versions
-| Version | Date | Modification     |
-|:--------|:-----|:-----------------|
-| v0.1    |      | Version Initiale |
+| Version | Date | Modification |
+|:--------|:-----|:-------------|
+| v0.1 | 18/10/2026 | Version initiale publiée sur le Wiki. |
+| v0.2 | 29/10/2026 | Restauration de la section 2.5 et réduction du MVP aux versions limitées de F-03 et F-08. Périmètre reporté dans le Wiki le 04/11/2026. |
+| v0.3 | 28/11/2026 | Ajout de la déclaration d’usage de l’IA et du lien vers la conversation client. Précisions sur la réservation du matériel de fête après la démonstration du 26/11/2026. [Compte rendu](https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/wiki/Compte-rendu-de-la-d%C3%A9monstration). |
 ## Convention d'identification
 | Element                    | Format  | Exemple |
 |:---------------------------|:--------|:--------|
@@ -101,9 +105,9 @@ https://oui.ephec.be/channels/cb35a9b0-86bd-4562-aed3-fab8e54a8994
 
 - **RM-01** : L’abonnement est annuel. La formule pleine coûte 30 € et permet d’emprunter trois objets simultanément. Le tarif réduit coûte 10 € et permet d’en emprunter deux simultanément.
 
-- **RM-02** : Un emprunt dure une semaine. Il peut être prolongé une seule fois, pour une semaine supplémentaire, si l’objet n’est pas réservé par un autre membre.
+- **RM-02** : En règle générale, un emprunt dure une semaine. Il peut être prolongé une seule fois, pour une semaine supplémentaire, si l’objet n’est pas réservé par un autre membre. Pour le matériel de fête réservé pour le week-end, le retrait a lieu le samedi et le retour est prévu le mercredi suivant.
 
-- **RM-03** : Les réservations sont gratuites et concernent une permanence précise. Un objet déjà emprunté peut être réservé pour la prochaine permanence.
+- **RM-03** : Les réservations sont gratuites et concernent une permanence précise. Un objet déjà emprunté peut être réservé pour la prochaine permanence. Le matériel de fête, comme les tonnelles et les tables pliantes, peut être réservé jusqu’à trois mois avant le samedi prévu pour le retrait.
 
 - **RM-04** : Si le membre ne vient pas chercher l’objet réservé, la réservation expire à la fin de la permanence concernée, sans frais.
 
@@ -158,7 +162,7 @@ https://oui.ephec.be/channels/cb35a9b0-86bd-4562-aed3-fab8e54a8994
   - Conservation : à définir avec la cliente.
   - Opérations : enregistrer, consulter et mettre à jour un abonnement par un bénévole (F-06). Les modalités de suspension restent à préciser.
 
-- **D-07** Réservation : membre concerné (D-01), exemplaire réservé (D-03), date d’enregistrement, permanence prévue pour le retrait et statut de la réservation. La permanence concernée doit être identifiable par sa date et ses horaires.
+- **D-07** Réservation : membre concerné (D-01), exemplaire réservé (D-03), date d’enregistrement, permanence prévue pour le retrait, date de retour prévue et statut de la réservation. La permanence concernée doit être identifiable par sa date et ses horaires.
   - Volume : nombre de réservations non précisé par la cliente.
   - Origine : actuellement dans le tableur séparé ; les nouvelles réservations seront enregistrées par les bénévoles. Les modalités de reprise des réservations existantes restent à préciser.
   - Conservation : à définir avec la cliente.
@@ -377,7 +381,7 @@ Les membres peuvent réserver les objets proposés par la bibliothèque, sous r�
 * **EF-07.3** : Le système vérifie que le membre remplit les conditions requises pour réserver un objet.
 * **EF-07.4** : Le système refuse une réservation si l'exemplaire ne peut pas être réservé, notamment s'il est retiré du catalogue ou indisponible selon les règles de gestion.
   * *Critère d'acceptation* : Un exemplaire déjà emprunté ne peut pas être réservé si la bibliothèque n'autorise pas les réservations sur les objets empruntés.
-* **EF-07.5** : Le système empêche la création de réservations incompatibles pour un même exemplaire, conformément aux règles de disponibilité.
+* **EF-07.5** : Le système empêche la création de réservations incompatibles pour un même exemplaire, conformément aux règles de disponibilité. Pour le matériel de fête, il refuse la réservation si une autre réservation ou un emprunt occupe déjà le même exemplaire pendant tout ou partie de la période du samedi au mercredi suivant.
 * **EF-07.6** : Le bénévole peut consulter les informations relatives à ses réservations.
 * **EF-07.7** : Le bénévole peut consulter et imprimer la liste des réservations de l'ensemble des membres.
 * **EF-07.8** : Le bénévole peut modifier les informations d'une réservation, dans les limites des règles de gestion.
@@ -394,7 +398,7 @@ Les membres peuvent réserver les objets proposés par la bibliothèque, sous r�
 Le bénévole peut enregistrer les emprunts et les retours des objets physiques. Le système assure le suivi des dates, des membres concernés et de la disponibilité des exemplaires.
 
 * **EF-08.1** : Le bénévole peut enregistrer l'emprunt d'un exemplaire par un membre.
-* **EF-08.2** : Le système enregistre le membre concerné, l'exemplaire emprunté, la date d'emprunt et la date de retour prévue.
+* **EF-08.2** : Le système enregistre le membre concerné, l'exemplaire emprunté, la date d'emprunt et la date de retour prévue. Pour un emprunt issu d’une réservation de matériel de fête, il reprend la date de retour prévue dans la réservation (D-07).
 * **EF-08.3** : Le système vérifie que le membre dispose d'un abonnement valide lorsque celui-ci est requis pour emprunter un objet.
 * **EF-08.4** : Le système vérifie que l'exemplaire peut être emprunté avant d'enregistrer l'opération.
   * *Critère d'acceptation* : Un exemplaire déjà emprunté ou indisponible dans la période voulu par le membre, retiré du catalogue ou indisponible à cause de son état ne peut pas faire l'objet d'un nouvel emprunt.
@@ -616,13 +620,15 @@ Le projet est réalisé dans un cadre scolaire , sans coût pour la bibliothèqu
 - **L-05** Le guide d'installation et de configuration de l'application
 
 ### 6.2. Échéances
-| SEMAINE | ECHEANCE                                                              |
-|:--------|:----------------------------------------------------------------------|
-| S2      | Validation du cahiers de charge                                       |
-|         | conception                                                            |
-|         | livraison du MVP (F-01 - F-08). reprises des membres et objets (L-03) |
-|         | second increment : F-09 - F-12                                        |
-|         | version finale , guide d'utilisation recette finale                   |
+| SEMAINE OU DATE | ECHEANCE |
+|:----------------|:---------|
+| À confirmer | Validation du cahiers de charge |
+| À confirmer | conception |
+| À confirmer | livraison du MVP (F-03 et F-08 en version limitée) |
+| À confirmer | reprises des membres et objets (L-03) |
+| 26/11/2026 | Démonstration de la première itération au représentant du client |
+| À confirmer | second increment : F-09 - F-12 |
+| À confirmer | version finale , guide d'utilisation recette finale |
 
 ### 6.3. Retours vers le client
 - Demo à la responsable et aux benevoles à chaque livraison et point technique
@@ -631,10 +637,10 @@ Le projet est réalisé dans un cadre scolaire , sans coût pour la bibliothèqu
 ## 7. Validation du projet
 
 - **Qui :** Les 06 Bénévoles et la resposable de la bibliothèque accompagnés d'un ou plusieurs membres du groupe  
-- **Quand :** En S2 pour la validation du cahier de charge, s-- pour la livraison du MVP et S-- pour la validation de la version finale   
+- **Quand :** Les dates de validation du cahier des charges et de la version finale ainsi que celle de la livraison du MVP restent à confirmer.   
 - **Sur quelle base :** la verification des critères d'exigences fonctionnelles section 3.1 , non fonctionnelles 3.2, des contraintes section 4  
 - **Suivi des anomalies :** Les anomalies sont rélévés et prise en compte, avec l'identifiant de la section concernées et sa gravité (mineure,majeure,bloquante)   
-- **Reception :** la responsable de la bibliothèque prononce la reception de la version finale en S-- s'il ne reste aucune anomalie bloquante ou majeure. Pour les anomalies mineures elles sont listées comme reservéés.
+- **Reception :** la responsable de la bibliothèque prononce la reception de la version finale à une date à confirmer s'il ne reste aucune anomalie bloquante ou majeure. Pour les anomalies mineures elles sont listées comme reservéés.
 
 ## 8. Questions ouvertes
 
