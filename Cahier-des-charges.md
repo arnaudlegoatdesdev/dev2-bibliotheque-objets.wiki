@@ -1,3 +1,9 @@
+## Utilisation de l’IA
+
+L’IA a été partiellement utilisée comme aide à la rédaction, notamment pour la reformulation, la correction et la mise au format Markdown.
+
+Modèles utilisés : GPT 6, GPT 6.1 et Gemini.
+
 # Cahier des charges - Bibliothèque d'objets
 
 ## Informations sur le document
