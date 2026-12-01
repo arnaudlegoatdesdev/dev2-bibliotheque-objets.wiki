@@ -33,7 +33,7 @@ Updated: 1/12/2026
 
 | Personne | Tache |
 |---|---|
-| Arnaud | Emprunts et retours|
+| Arnaud | Emprunts, retours et réservation|
 | Ulrich| Membres et catalogue|
 | Césaire | Comptes, sécurité et données|
 | Gauthier | mise à jour des diagrammes|
