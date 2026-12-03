@@ -241,7 +241,7 @@ def admin_reset_password(
 `dev2-bibliotheque-objets/Services/password_service.py` — méthode `admin_reset_password()`.
 
 Lien GitHub :  
-`https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/password_service.py#L218`
+`[voir sur GitHub](https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/password_service.py#L218)`
 
 ### 3.2. Tableau des valeurs d'entrée et de sortie
 
