@@ -82,7 +82,7 @@ def create_user(
 `dev2-bibliotheque-objets/Services/user_service.py` — méthode `create_user()`.
 
 Lien GitHub :  
-`https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/user_service.py#L314`
+[Voir sur GitHub](https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/user_service.py#L314)
 
 ### 1.2. Tableau des valeurs d'entrée et de sortie
 
@@ -164,7 +164,7 @@ def login(
 `dev2-bibliotheque-objets/Services/auth_service.py` — méthode `login()`.
 
 Lien GitHub :  
-`https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/auth_service.py#L175`
+[Voir sur GitHub](https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/auth_service.py#L175)
 
 ### 2.2. Tableau des valeurs d'entrée et de sortie
 
@@ -241,7 +241,7 @@ def admin_reset_password(
 `dev2-bibliotheque-objets/Services/password_service.py` — méthode `admin_reset_password()`.
 
 Lien GitHub :  
-`[voir sur GitHub](https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/password_service.py#L218)`
+[Voir sur GitHub](https://github.com/arnaudlegoatdesdev/dev2-bibliotheque-objets/blob/Models/Services/password_service.py#L218)
 
 ### 3.2. Tableau des valeurs d'entrée et de sortie
 
